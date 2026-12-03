@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "source": "https://www.google.com/maps?cid=14536238077468524095",
+    "method": "親によるGoogleマップ公開表示の直接確認",
+    "csvName": "鉄板居酒屋GION わ｜Okonomiyaki Teppanyaki Izakaya 京都祇園",
+    "weeklyHours": {
+      "日曜日の営業時間": "16:00-22:00",
+      "月曜日の営業時間": "16:00-22:00",
+      "火曜日の営業時間": "",
+      "水曜日の営業時間": "16:00-22:00",
+      "木曜日の営業時間": "16:00-22:00",
+      "金曜日の営業時間": "16:00-22:00",
+      "土曜日の営業時間": "16:00-22:00"
+    },
+    "checkedDate": "2026-12-03"
+  },
+  "sources": [
+    "https://gionwa.com/",
+    "https://www.tablecheck.com/en/gionwa/reserve/message",
+    "https://www.google.com/maps?cid=14536238077468524095"
+  ],
+  "photoSource": {
+    "folder": "1N4V8OS7CT5DE88OTjkv6B8o-S8pv5Vsa",
+    "hero": {
+      "driveId": "1Ddwe2RYbb9546ZXgA2GdYYgzyvCy9Eh_",
+      "title": "EBD96A7B-9635-467D-8468-198C5933A0EF.jpeg",
+      "width": 603,
+      "height": 603
+    },
+    "detail": {
+      "driveId": "1d6KDms3ByR7fje8j57-Qi1Hj9pSf4gst",
+      "title": "B69481F2-B0F1-4E74-BBD9-C2B58720C4E9.jpeg",
+      "width": 750,
+      "height": 750
+    }
+  },
+  "omissions": [
+    "TableCheckは実在店舗名へ転送することを確認したが本文取得は簡略表示。",
+    "Google Maps公開名・公開NAPを確認。通常営業時間はGoogle最新CSVを優先し、公式・投稿の旧時刻はサイト本文から除外。祝日・臨時変更は予約時確認。"
+  ],
+  "instagramDirectProfileVerified": true
+}
